@@ -236,14 +236,6 @@ SKIP_MODEL_TESTS=1 pytest -q          # macOS / Linux
 $env:SKIP_MODEL_TESTS=1; pytest -q    # Windows PowerShell
 ```
 
-## Screenshots
-
-Add your own screenshots to `docs/screenshots/` and link them here, for example:
-
-| General Chat | Document Chat with sources and verification |
-|---|---|
-| `docs/screenshots/general-chat.png` | `docs/screenshots/document-chat.png` |
-
 ## Limitations
 
 * **Verification is not a guarantee.** A model judges claims against the retrieved excerpts. This lowers the risk of unsupported statements but cannot rule them out, and it can't see information that was never retrieved.
