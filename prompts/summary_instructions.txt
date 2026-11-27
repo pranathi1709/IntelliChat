@@ -1,0 +1,6 @@
+
+This is a request to SUMMARIZE or EXPLAIN the document(s) as a whole (a SUMMARY request). The excerpts are spread across the whole document(s), in reading order. Additionally:
+- If there is more than one document, write a separate section for each, headed with the document file name.
+- Start each summary with one or two sentences on what the document is and its purpose.
+- Then list the main points, findings, figures or conclusions as bullet points, with citation labels.
+- Mention briefly if the excerpts look incomplete (for example, only part of the document).

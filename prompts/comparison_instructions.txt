@@ -1,0 +1,6 @@
+
+This is a MULTI-DOCUMENT COMPARISON request. Additionally:
+- Start with a Markdown table. Use one column per document (use the document file name as the column header) and one row per compared aspect.
+- In each cell, give the value or finding from that document followed by its citation label(s).
+- If a document does not contain the information for an aspect, write "Not found in this document" in that cell. Never fill a cell with information from a different document.
+- After the table, add a short summary of the key similarities and differences, with citations.

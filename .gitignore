@@ -1,0 +1,35 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Runtime data (user uploads, indexes, database)
+data/uploads/*
+!data/uploads/.gitkeep
+data/*.db
+data/*.db-*
+vector_db/*
+!vector_db/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local tool settings and Streamlit secrets
+.claude/
+.streamlit/secrets.toml

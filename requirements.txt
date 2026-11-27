@@ -1,0 +1,31 @@
+# IntelliChat dependencies — tested with Python 3.11–3.13.
+# Versions are pinned to the set validated by the test suite; compatible
+# ranges keep patch/minor fixes available.
+
+# LLM backends: Claude API (paid) and Ollama (free, local)
+anthropic>=2.14,<3
+ollama>=0.6,<1
+
+# Web UI
+streamlit>=1.67,<2
+
+# RAG framework (LangChain core + splitter + Hugging Face embeddings)
+langchain-core>=1.8,<2
+langchain-text-splitters>=1.2,<2
+langchain-huggingface>=1.3,<2
+sentence-transformers>=6.3,<7
+
+# Vector search and keyword search
+faiss-cpu>=1.16,<2
+rank-bm25==0.2.2
+numpy>=2.0,<3
+
+# PDF processing
+pymupdf>=2.1,<3
+
+# Configuration and validation
+python-dotenv>=1.2,<2
+pydantic>=2.14,<3
+
+# Testing
+pytest>=9.2,<10

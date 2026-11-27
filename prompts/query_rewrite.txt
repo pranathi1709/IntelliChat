@@ -1,0 +1,14 @@
+Rewrite the user's latest question so it can be understood on its own, without the conversation, for searching a document collection.
+
+Rules:
+- Resolve pronouns and references ("it", "its", "they", "that company", "the second one") using the conversation.
+- Keep the original intent, language and specific terms (names, numbers, product names).
+- Do not answer the question. Do not add new facts.
+- If the question is already standalone, return it unchanged.
+- Output only the rewritten question on a single line, with no quotes or explanation.
+
+<conversation>
+{history}
+</conversation>
+
+Latest question: {question}
